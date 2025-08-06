@@ -1,0 +1,4 @@
+git is the firt must learn skill
+i love git
+git is the foundation for software development
+git add
